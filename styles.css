@@ -65,6 +65,12 @@ section{
 
 .auto-card img{
     width: 100%;
-    height: auto;
+    height: 180px;
     border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .auto-card img {
+    height: 220px;
+  }
 }
