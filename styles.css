@@ -71,7 +71,6 @@ section{
 .auto-grid{
     display: flex;
     grid-template-columns: 1fr;
-    
     gap: 1rem;
     margin-top: 1rem;
     
@@ -103,6 +102,62 @@ section{
 }
 
 .contact {
-    font-family: Inter, sans-serif;
-    color: #000000
+    background: #f9f9f9;
+    padding: 4rem 2rem;
+    color: #333;
+}
+
+.contact form {
+    padding-right: 10rem;
+    max-width: 650px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.contact input,
+.contact textarea {
+    padding: 0.6rem 0.9rem;
+    font-size: 0.95rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+.contact textarea {
+    grid-column: span 2;
+    height: 100px;
+    resize: none;
+}
+
+.contact button {
+    grid-column: span 2;
+    padding: 0.75rem;
+    font-size: 1rem;
+    background-color: #555;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #888;
+    box-shadow: 0 0 5px rgba(136, 136, 136, 0.5);
+}
+.contact button:hover {
+    background-color: #333;
+    transform:translateY(-2px)
+}
+
+footer{
+    background: #0a0f1f;
+    color: white;
+    text-align: center;
+    padding: 1rem;
 }
